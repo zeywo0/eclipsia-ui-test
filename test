@@ -5022,7 +5022,7 @@ function Window:_updateBats()
 	local bats = {}
 	for _ = 1, IS_TOUCH and 5 or 8 do
 		local width = math.random(40, 60)
-		local tilt = 12
+		local tilt = 10
 		local props = {
 			Rotation = tilt,
 			AnchorPoint = Vector2.new(0.5, 0.5),
